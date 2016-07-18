@@ -38,9 +38,16 @@ As much as possible, we should not partially obscure or cut off text or other pa
 
 
 ## 1:1 pixel ratio
-At larger screen sizes (1200px or wider), screenshots should be exactly 1:1 pixel ratio so that text and edges are razor sharp on monitors, which often are not as sharp as todays premium laptops due to their lower pixel density.
+**81% of our users have browser width of 1200px or wider.** (From a sample of 10,674 users between June 17-July 17, 2016).
 
-In a sample of 10,674 users (between June 17-July 17, 2016) **81% had a screen size of 1200px or wider.**  
+This means that at larger screen sizes (1200px or wider), screenshots should be exactly 1:1 pixel ratio, so that text and edges are razor sharp on monitor.  Another reason to do this is that desktop monitors are often not as sharp as todays premium laptops due to their lower pixel density.
+
+To achieve this, ensure screenshots are taken at or cropped to exactly **750 px** wide (height is irrelevant).  This is the exact width of our documentation content area at larger screen sizes.
+
+**TIP:** Use the "Developer Tools" console and type in `window.resizeTo(750,500)` to get a perfect 750 px wide window in VS Code.  Feel free to change the "500" to get whatever height you want.
+
+## Zoom
+VS Code allows for zooming at multiple levels.  However, when we take screenshots, we should always be at 100% zoom, unless there is a specific need to zoom in or zoom out.  When we do zoom in or out, we should only do so by 1 level in either direction (75% or 125% zoom, in other word).
 
 ## Anti-patterns
 ![crop screenshots to feature](https://raw.githubusercontent.com/Microsoft/vscode-docs/master/wiki/images/not-cropped.png)
