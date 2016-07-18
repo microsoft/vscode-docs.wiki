@@ -38,7 +38,9 @@ As much as possible, we should not partially obscure or cut off text or other pa
 
 
 ## 1:1 pixel ratio
-At medium screen sizes and larger (> 992px), screenshots should be exactly 1:1 pixel ratio so that text and edges are razor sharp.  This also ensures visual consistency across multiple screenshots and what users see on their copies of VS Code.
+At larger screen sizes (1200px or wider), screenshots should be exactly 1:1 pixel ratio so that text and edges are razor sharp on monitors, which often are not as sharp as todays premium laptops due to their lower pixel density.
+
+In a sample of 10,674 users (between June 17-July 17, 2016) **81% had a screen size of 1200px or wider.**  
 
 ## Anti-patterns
 ![crop screenshots to feature](https://raw.githubusercontent.com/Microsoft/vscode-docs/master/wiki/images/not-cropped.png)
