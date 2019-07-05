@@ -48,8 +48,3 @@ To achieve this, ensure screenshots are taken at or cropped to exactly **750 px*
 
 ## Zoom
 VS Code allows for zooming at multiple levels.  However, when we take screenshots, we should always be at 100% zoom, unless there is a specific need to zoom in or zoom out.  When we do zoom in or out, we should only do so by 1 level in either direction (75% or 125% zoom, in other word).
-
-## Anti-patterns
-![crop screenshots to feature](https://raw.githubusercontent.com/Microsoft/vscode-docs/master/wiki/images/not-cropped.png)
-
-![If no context is needed, crop into the feature.](https://raw.githubusercontent.com/Microsoft/vscode-docs/master/wiki/images/cropped-wrong-no-context-required.png)
