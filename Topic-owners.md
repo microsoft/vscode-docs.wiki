@@ -1,9 +1,34 @@
-Mapping of topics to teams, PMs, and/or writers
+# Mapping of topics to teams, PMs, and/or writers
 
-* docs/java - Nick Zhu (PM)
-* docs/python - Ryan Molyneaux (writer)
-* docs/datascience - Ryan Molyneaux (writer)
-* docs/containers - Gordon Hogenson (writer)
-* docs/cpp - C++ extension team, no PM at present
+## General areas
 
-all other content - Greg Van Liew (writer)
+### Java - Nick Zhu (PM)
+
+* docs/java
+* docs/languages/java
+
+### Python - Ryan Molyneaux (writer)
+
+* docs/python
+* docs/languages/python
+
+### Data Science/Jupyter  - Ryan Molyneaux (writer)
+
+* docs/datascience
+
+### Docker/Containers - Gordon Hogenson (writer)
+
+* docs/containers
+
+### C++ - C++ extension team, no PM at present (vcvscode alias)
+
+* docs/cpp
+* docs/languages/cpp
+
+## Specific topics
+
+* docs/languages/csharp - Mika Dumont (PM)
+* docs/languages/dotnet - Mika Dumont (PM)
+* docs/azure/aksextensions - Tatsat Mishra (engineer)
+
+## All other VS Code content - Greg Van Liew (writer)
