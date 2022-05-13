@@ -20,7 +20,7 @@
 
 * docs/containers
 
-### C++ - C++ extension team, no PM at present (vcvscode alias)
+### C++ - C++ extension team, Sinem Akinci (PM) (vcvscode alias)
 
 * docs/cpp
 * docs/languages/cpp
