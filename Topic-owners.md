@@ -25,11 +25,14 @@
 * docs/cpp
 * docs/languages/cpp
 
+### PowerShell - Sydney Smith (PM), Andy Jordan (Dev), Sean Wheeler (Content Dev)
+
+* docs/languages/powershell
+
 ## Specific topics
 
 * docs/languages/csharp - Mika Dumont (PM)
 * docs/languages/dotnet - Mika Dumont (PM)
-* docs/languages/powershell - Sydney Smith (PM), Andy Jordan (Dev), Sean Wheeler (Content Dev)
 * docs/azure/aksextensions - Tatsat Mishra (engineer)
 
 ## All other VS Code content - Greg Van Liew (writer)
