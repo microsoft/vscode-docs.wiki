@@ -29,6 +29,7 @@
 
 * docs/languages/csharp - Mika Dumont (PM)
 * docs/languages/dotnet - Mika Dumont (PM)
+* docs/languages/powershell - Sydney Smith (PM), Andy Jordan (Dev), Sean Wheeler (Content Dev)
 * docs/azure/aksextensions - Tatsat Mishra (engineer)
 
 ## All other VS Code content - Greg Van Liew (writer)
