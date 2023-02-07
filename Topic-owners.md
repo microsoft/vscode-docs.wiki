@@ -29,6 +29,10 @@
 
 * docs/languages/powershell
 
+### Azure - Grace Kulin (PM)
+
+* docs/azure
+
 ## Specific topics
 
 * docs/languages/csharp - Mika Dumont (PM)
