@@ -7,12 +7,12 @@
 * docs/java
 * docs/languages/java
 
-### Python - Ryan Molyneaux (writer)
+### Python - Luciana Abud (PM)
 
 * docs/python
 * docs/languages/python
 
-### Data Science/Jupyter  - Ryan Molyneaux (writer)
+### Data Science/Jupyter  - Soojin Choi (PM)
 
 * docs/datascience
 
@@ -20,7 +20,7 @@
 
 * docs/containers
 
-### C++ - C++ extension team, Sinem Akinci (PM) (vcvscode alias)
+### C++ - C++ extension team, Alexandra Kemper (PM) (vcvscode alias)
 
 * docs/cpp
 * docs/languages/cpp
