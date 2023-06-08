@@ -27,18 +27,22 @@
 
 Issues needing C++ extension team attention should be transferred to the vscode-cpptools repo and labeled `transferred-from-docs`
 
+### C# - Katie Savage, Leslie Richardson (PMs)
+
+* docs/csharp
+* docs/languages/csharp
+* docs/languages/dotnet
+
 ### PowerShell - Sydney Smith (PM), Andy Jordan (Dev), Sean Wheeler (Content Dev)
 
 * docs/languages/powershell
 
-### Azure - Grace Kulin (PM)
+### Azure - Misty Hays (PM)
 
 * docs/azure
 
 ## Specific topics
 
-* docs/languages/csharp - Mika Dumont (PM)
-* docs/languages/dotnet - Mika Dumont (PM)
 * docs/azure/aksextensions - Tatsat Mishra (engineer)
 
 ## All other VS Code content - Greg Van Liew (writer)
