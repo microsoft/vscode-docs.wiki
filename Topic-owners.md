@@ -25,6 +25,8 @@
 * docs/cpp
 * docs/languages/cpp
 
+Issues needing C++ extension team attention should be transferred to the vscode-cpptools repo and labeled `transferred-from-docs`
+
 ### PowerShell - Sydney Smith (PM), Andy Jordan (Dev), Sean Wheeler (Content Dev)
 
 * docs/languages/powershell
