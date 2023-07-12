@@ -27,6 +27,8 @@
 
 Issues needing C++ extension team attention should be transferred to the vscode-cpptools repo and labeled `transferred-from-docs`
 
+* docs/cpp/cmake-linux - Sinem Akinci
+
 ### C# - Katie Savage, Leslie Richardson (PMs)
 
 * docs/csharp
