@@ -2,7 +2,7 @@
 
 Terms and capitalization used in VS Code documentation.
 
-In general, VS Code specific "things" are capitalized. These can be UI elements such as the "Command Palette" or features such as "Settings Sync".
+In general, VS Code specific "things" are capitalized. These can be UI elements such as the "Command Palette" or features such as "Settings Sync". Not only does this help indicate that something is specific to VS Code, it also helps make the UI or feature "pop" in the text.
 
 General software terms or UI elements are not capitalized. For example, "syntax highlighting" or "terminal" are general terms and not capitalized.
 
@@ -14,30 +14,77 @@ Don't use "VSCode" or "Code".
 
 ## VS Code UI terms
 
-VS Code UI terms try to follow the naming and capitalization used in the editor UI.
+VS Code UI terms try to follow the naming and capitalization used in the VS Code UI.
 
 * Command Palette
+* Quick Pick
 * Activity Bar
 * Status Bar 
 * Primary Side Bar
 * Secondary Side Bar
 * Panels (the region)
 * File Explorer view
+* Outline view
+* Timeline view
+* Search view
 * Source Control view
-* Debug view
+* Run and Debug view
 * Extensions view
 * Output panel
+* Problems panel
 * Debug Console
-* Accessible View
+* Settings editor
+* Keyboard Shortcuts editor
+* Accessible View - not a view in the usual VS Code sense, accessibility-specific UI element 
 * Command Center
 * Custom Layout Controls
+* Chat view, inline Chat, Quick Chat
+* Notifications area, instance is a "notification"
+* Zen mode
 
 ### general terms
 
 * menu items
 * tool bar
 * editor
+* editor group
+* editor tabs
+* minimap
+* breadcrumbs
 * terminal, integrated terminal
+* audio cues
+* window
+
+# VS Code feature terms
+
+* Settings Sync
+* Workspace Trust
+* Code Action
+* Quick Fix
+* Color Theme
+* File Icon Theme
+* Profiles, instance can be lower case "switch your profile".
+* Sticky Scroll
+* GitHub Copilot (Chat), subsequent Copilot (Chat)
+* GitHub Codespaces, instance is lowercase "codespace" as in "connect to your codespace".
+* VS Code for the Web, vscode.dev
+
+### general features
+
+* smart completions
+* syntax highlighting
+* semantic highlighting
+* display language (locale)
+
+## Visual Studio terms
+
+* IntelliSense
+* CodeLens
+* Tunnels
+* Marketplace
+* Language Pack
+* Extension Pack
+* Keymaps  
 
 ## Avoid "widget"
 
@@ -45,15 +92,3 @@ VS Code UI terms try to follow the naming and capitalization used in the editor 
 
 * Find control
 * Search control
-
-# VS Code feature terms
-
-* Settings Sync
-* Workspace Trust
-* GitHub Copilot, subsequent Copilot
-* GitHub Codespaces, instance is lowercase "codespace" as in "connect to your codespace".
-
-## Visual Studio terms
-
-* IntelliSense
-* CodeLens  
