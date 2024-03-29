@@ -42,7 +42,7 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * Notifications area, instance is a "notification"
 * Zen mode
 
-### general terms
+### General terms
 
 * menu items
 * tool bar
@@ -54,6 +54,7 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * terminal, integrated terminal
 * audio cues
 * window
+* diff editor
 
 # VS Code feature terms
 
@@ -69,7 +70,7 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * GitHub Codespaces, instance is lowercase "codespace" as in "connect to your codespace".
 * VS Code for the Web, vscode.dev
 
-### general features
+### General features
 
 * smart completions
 * syntax highlighting
