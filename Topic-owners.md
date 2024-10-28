@@ -39,7 +39,7 @@ Issues needing C++ extension team attention should be transferred to the vscode-
 
 * docs/languages/powershell
 
-### Azure - Misty Hays (PM)
+### Azure - Misty Miller (PM)
 
 * docs/azure
 
@@ -47,4 +47,4 @@ Issues needing C++ extension team attention should be transferred to the vscode-
 
 * docs/azure/aksextensions - Tatsat Mishra (engineer)
 
-## All other VS Code content - Greg Van Liew (writer)
+## All other VS Code content - Nick Trogh (writer)
