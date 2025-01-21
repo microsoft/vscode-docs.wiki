@@ -39,7 +39,7 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * Accessible View - not a view in the usual VS Code sense, accessibility-specific UI element 
 * Command Center
 * Custom Layout Controls
-* Chat view, Inline Chat, Quick Chat
+* Chat view, Inline Chat, Quick Chat, Editor Inline Chat, Terminal Inline Chat
 * Notifications area, instance is a "notification"
 * Zen mode
 
@@ -56,6 +56,7 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * audio cues
 * window
 * diff editor
+* keyboard shortcut (avoid using "keybinding")
 
 # VS Code feature terms
 
