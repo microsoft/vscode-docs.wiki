@@ -59,6 +59,15 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * diff editor
 * keyboard shortcut (avoid using "keybinding")
 
+### AI-related terms
+
+* chat
+* chat input field
+* chat mode, agent mode, edit mode, ask mode
+* model switcher, model dropdown menu
+* code completion(s)
+* next edit suggestion(s)
+
 # VS Code feature terms
 
 * Settings Sync
