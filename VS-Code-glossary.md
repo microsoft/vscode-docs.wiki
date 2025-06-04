@@ -63,6 +63,8 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 
 * chat
 * chat input field
+* (chat) prompt, (chat) request
+* chat response
 * chat mode, agent mode, edit mode, ask mode
 * model switcher, model dropdown menu
 * code completion(s)
