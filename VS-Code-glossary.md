@@ -42,6 +42,7 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * Chat view
 * Notifications area, instance is a "notification"
 * Zen mode
+* Find control
 
 ### General terms
 
