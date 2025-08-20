@@ -68,11 +68,11 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 * (chat) prompt, (chat) request
 * chat response
 * chat mode, agent mode, edit mode, ask mode
-* chat mode switcher, chat mode dropdown menu
-* model switcher, model dropdown menu
+* chat mode picker, chat mode dropdown menu
+* model picker, model dropdown menu
 * code completion(s)
 * next edit suggestion(s)
-* auto-model selection
+* auto model selection (auto)
 * custom instructions, instructions file
 * prompt file
 
