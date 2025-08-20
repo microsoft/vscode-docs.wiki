@@ -47,6 +47,7 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 ### General terms
 
 * menu items
+* dropdown menu
 * tool bar
 * editor
 * editor group
