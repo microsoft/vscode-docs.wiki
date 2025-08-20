@@ -61,14 +61,20 @@ VS Code UI terms try to follow the naming and capitalization used in the VS Code
 
 ### AI-related terms
 
+* Chat view
 * chat
 * chat input field
 * (chat) prompt, (chat) request
 * chat response
 * chat mode, agent mode, edit mode, ask mode
+* chat mode switcher, chat mode dropdown menu
 * model switcher, model dropdown menu
 * code completion(s)
 * next edit suggestion(s)
+* auto-model selection
+* custom instructions, instructions file
+* prompt file
+
 
 # VS Code feature terms
 
