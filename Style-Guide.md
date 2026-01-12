@@ -27,7 +27,7 @@ Well-taken screenshots can break up the monotony of reading and help users more 
 
 - **Use the default dark theme**, unless when discussing themes or concepts that warrant using a different theme
 - **Use zoom level 1**, unless there is an explicit need to zoom in or out
-- **Use same window size** across a document
+- **Use the same VS Code window size**.
 
 ## Screenshot checklist
 
@@ -35,7 +35,7 @@ Well-taken screenshots can break up the monotony of reading and help users more 
 * [ ] Use native monitor resolution.
 * [ ] VS Code logical window size is 1280px wide (on retina, double the size will be captured). 
    
-   > **Tip**: use the "Developer Tools" console and type in `window.resizeTo(1280,800)`. 
+   > **Tip**: type the "Developer Tools" console and type in `window.resizeTo(1280,800)`, or use a utility like [Sizer](https://www.brianapps.net/sizer4/) (Windows).
 
 * [ ] Set VS Code window zoom level to 1 (`"window.zoomLevel": 1`)
 * [ ] Use default dark theme.
