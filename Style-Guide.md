@@ -29,6 +29,12 @@ Well-taken screenshots can break up the monotony of reading and help users more 
 - **Use zoom level 1**, unless there is an explicit need to zoom in or out
 - **Use the same VS Code window size**.
 
+## Screenshot filename rules
+
+- Image filenames use all lowercase and use dashes (`-`) as word separator. For example: `![Debug Breakpoints](images/debugging/breakpoints-view.png)`
+- Use relative path names to link to an image (path and filename are case-sensitive!)
+- Don't update images in-place because they are cached on the server for indeterminate time. Create a new file and add a version indicator (e.g. yyyymmddseq) to the image filename.
+
 ## Screenshot checklist
 
 * [ ] Display scaling is 100% (Windows), Default (macOS).
