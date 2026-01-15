@@ -33,7 +33,7 @@ Well-taken screenshots can break up the monotony of reading and help users more 
 
 * [ ] Display scaling is 100% (Windows), Default (macOS).
 * [ ] Use native monitor resolution.
-* [ ] VS Code logical window size is 1280px wide (on retina, double the size will be captured). 
+* [ ] Set the VS Code window size to 1600px wide (FYI, on retina double the size will be captured, no problem!). 
    
    > **Tip**: type the "Developer Tools" console and type in `window.resizeTo(1280,800)`, or use a utility like [Sizer](https://www.brianapps.net/sizer4/) (Windows).
 
