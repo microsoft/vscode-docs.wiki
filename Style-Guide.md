@@ -33,9 +33,9 @@ Well-taken screenshots can break up the monotony of reading and help users more 
 
 * [ ] Display scaling is 100% (Windows), Default (macOS).
 * [ ] Use native monitor resolution.
-* [ ] Set the VS Code window size to 1600px wide (FYI, on retina double the size will be captured, no problem!). 
+* [ ] Set the VS Code window size to **1600px wide** (FYI, on retina double the size will be captured, no problem!). 
    
-   > **Tip**: type the "Developer Tools" console and type in `window.resizeTo(1280,800)`, or use a utility like [Sizer](https://www.brianapps.net/sizer4/) (Windows).
+   > **Tip**: in Developer Tools console, type `window.resizeTo(1600,1000)`, or use a utility like [Sizer](https://www.brianapps.net/sizer4/) (Windows).
 
 * [ ] Set VS Code window zoom level to 1 (`"window.zoomLevel": 1`)
 * [ ] Use default dark theme.
