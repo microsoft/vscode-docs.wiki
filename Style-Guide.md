@@ -47,5 +47,48 @@ Well-taken screenshots can break up the monotony of reading and help users more 
 * [ ] Use default dark theme.
 * [ ] Use default fonts.
 
+# Feature videos
+
+## Video content rules
+
+### Include only what matters
+
+- **Remove anything that's not part of the feature** being demonstrated, such as the primary sidebar or unrelated editors.
+- **Be mindful of sensitive information** you don't want to show, such as email addresses, API keys, or other personal data. Cut them out in post-production if needed.
+- **Hide language models** that are not publicly available.
+- **Use a relatable user scenario** to demo the feature. This helps viewers understand how the feature fits into their workflow.
+
+### Be consistent
+
+- **Display scaling** is 100% (Windows), Default (macOS).
+- **Use a consistent VS Code window size** of **1600px wide**.
+- **Set VS Code zoom level to 1x or 2x**, depending on how much content needs to be shown.
+- **Use the default dark theme and fonts**.
+
+## Recording tips
+
+- **Enable screencast mode.** Useful if the highlighting mouse clicks is useful. Disable when you typing is involved.
+- **Use copy-paste instead of manual typing.** Unless typing itself is the feature being demonstrated.
+- **Don't move the cursor unnecessarily.** This helps in post-production for trimming pauses and unnecessary scenes.
+- **Rehearse!**. But record your rehearsals. Sometimes trimming is the only thing needed to turn a rehearsal into a great video.
+
+## Editing and post-production
+
+- **Trim the video** to only what is needed to showcase the feature.
+- **Keep the video length below 30 seconds.** You can usually trim a lot of noise and pauses.
+- **When you have a long spinner**, cut out the middle part or speed up that section in post-production.
+
+## Video checklist
+
+* [ ] Display scaling is 100% (Windows), Default (macOS).
+* [ ] VS Code window size is 1600px wide.
+* [ ] VS Code zoom level is 1x or 2x.
+* [ ] Use default dark theme and fonts.
+* [ ] Remove UI elements not related to the feature.
+* [ ] No sensitive information visible (email, API keys, etc.).
+* [ ] Non-public language models are hidden.
+
+* [ ] Video is trimmed and under 30 seconds.
+
 > [!TIP]
-> Create a dedicated [VS Code profile](https://code.visualstudio.com/docs/configure/profiles) for taking screenshots.
+> Create a dedicated [VS Code profile](https://code.visualstudio.com/docs/configure/profiles) for screenshots or demo videos.
